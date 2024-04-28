@@ -22,6 +22,9 @@ Result:
 ModelFile has `GetSection (string, Dictionary<string, object>)` method to parse sections.
 Sections is code blocks that enclosed in `!==` and `==!`. These blocks have name and we can get and parse it.
 
+> [!IMPORTANT]  
+> All sections must be located at the end of file and there should be nothing between it.
+
 Sections example:
 ```html
 <ul>
