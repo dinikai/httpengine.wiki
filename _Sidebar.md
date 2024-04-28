@@ -3,6 +3,6 @@
   * [Builder](HttpApplication-class#builder)
 * [Models](Models)
 * [Views](Views)
-* [HTML parsing](HTML-parsing)
+* [HTML parsing with ModelFile](HTML-parsing-with-ModelFile)
   * [Tags](HTML-parsing#Tags)
   * [Sections](HTML-parsing#sections)
