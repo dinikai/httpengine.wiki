@@ -7,5 +7,6 @@
 * [HTML parsing](HTML-parsing-with-ModelFile)
   * [Tags](HTML-parsing-with-ModelFile#Tags)
   * [Sections](HTML-parsing-with-ModelFile#sections)
+* [Layouts](Layouts)
 * [Maps](Maps)
 * [Routing queue](Routing-queue)
