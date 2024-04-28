@@ -21,7 +21,7 @@ class IndexModel : Model
 ```
 In constructor we have set list of routes. If we leave routes empty, model will be called anyway. Any model may override `OnRequest` method that called when user requests any of routes.
 
-In this example we got an view via `View` method and returned view result (read about views [here](https://github.com/dinikai/httpengine/wiki/Views)).
+In this example we got an view via `View` method and returned view result (read about views [here](Views)).
 
 ## Enabling a model
 To make the model enabled you need to add it to model list at `HttpApplication` class via `UseModel<T>()` method:
