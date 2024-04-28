@@ -10,7 +10,7 @@ app.Run();
 ```
 
 ## Builder
-`HttpApplicationBuilder` is a class for building `HttpApplication` with given options:
+`HttpApplicationBuilder` is a class for building `HttpApplication` with given options listed in `HttpApplicationBuilderOptions`:
 * *Router* - the router associated with the application
 * *Hosts* - hosts that the application will listen to
 * *Layout* - default layout for the application
