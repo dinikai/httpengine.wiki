@@ -19,3 +19,4 @@ app.Run();
 * *CacheControl* - cache control options
 * *Handler* - handler parameter name for the application
 * *ContentEncoding* - the encoding for the pages.
+Any options that are not set will be set with the default options.
