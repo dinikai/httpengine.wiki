@@ -29,4 +29,4 @@ To make the model enabled you need to add it to model list at `HttpApplication` 
 app.UseModel<IndexModel>();
 ```
 
-After this moves we can call our model by making a request to */index* or */* addresses.
+After this moves we can call our model by making a request to */index* or */* address.
