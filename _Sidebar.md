@@ -1,4 +1,5 @@
 * [Get started](Home)
+***
 * [HttpApplication](HttpApplication-class)
   * [Builder](HttpApplication-class#builder)
 * [Files structure](Files-structure)
