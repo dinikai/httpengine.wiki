@@ -1,7 +1,7 @@
-The view's `File(string)` method returns an instance of `ModelFile` class that provides a different ways to parse **HTML** file:
+The view's `File (string)` method returns an instance of `ModelFile` class that provides a different ways to parse **HTML** file:
 
-## `ParseView(Dictionary<string, object>)`
-`ParseView()` method parses file by replacing special tags. For example, this HTML file:
+## `ParseView (Dictionary<string, object>)`
+`ParseView` method parses file by replacing special tags. For example, this HTML file:
 ```html
 <h1>@tag;</h1>
 ```
@@ -18,7 +18,7 @@ Result:
 <h1>04/28/2024 09:54:24</h1>
 ```
 
-## `GetSection(string, Dictionary<string, object>)`
+## `GetSection (string, Dictionary<string, object>)`
 Sections example in HTML code:
 ```html
 <ul>
