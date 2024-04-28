@@ -12,11 +12,21 @@ class IndexModel : Model
         };
     }
     
-    public ModelResult OnRequest(ModelRequest request)
+    public override ModelResult OnRequest(ModelRequest request)
     {
-        return new(File("index.html", request));
+        var view = View<IndexView>();
+        return new ModelResult(view.GetView(request));
     }
 }
 ```
-In constructor we have set list of routes. If we leave routes empty, model will be called anyway.<br>
-Any model must have `OnRequest` method that called when user requests any of routes. In example we calling `File` method, that open a file from public directory, applies an layout and returns array of bytes.
+In constructor we have set list of routes. If we leave routes empty, model will be called anyway. Any model may override `OnRequest` method that called when user requests any of routes.
+
+In this example we got an view via `View` method and returned view result (read about views [here](https://github.com/dinikai/httpengine/wiki/Views)).
+
+## Enabling a model
+To make the model enabled you need to add it to model list at `HttpApplication` class via `UseModel<T>()` method:
+```c#
+app.UseModel<IndexModel>();
+```
+
+After this moves we can call our model by making a request to */index* or */* addresses.
