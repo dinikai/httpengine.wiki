@@ -1,7 +1,7 @@
 The view's `File (string)` method returns an instance of `ModelFile` class that provides a different ways to parse **HTML** file:
 
-## `ParseView (Dictionary<string, object>)`
-`ParseView` method parses file by replacing special tags. For example, this HTML file:
+## Tags
+`ParseView (Dictionary<string, object>)` method parses file by replacing special tags. For example, this HTML file:
 ```html
 <h1>@tag;</h1>
 ```
@@ -18,18 +18,21 @@ Result:
 <h1>04/28/2024 09:54:24</h1>
 ```
 
-## `GetSection (string, Dictionary<string, object>)`
-Sections example in HTML code:
+## Sections
+ModelFile has an `GetSection (string, Dictionary<string, object>)` method to parse sections.
+Sections is code blocks that enclosed in `!==` and `==!`. These blocks have name and we can get it and parse it.
+
+Sections example:
 ```html
 <ul>
     @listElements;
 </ul>
 
-!==element;
+!==element; // Section name
 <li>$content;</li>
 ==!
 ```
-
+Will be parsed with:
 ```c#
 var file = File("file.html", request);
 
