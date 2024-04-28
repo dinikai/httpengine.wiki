@@ -1,7 +1,7 @@
 * [Get started](Home)
 * [HttpApplication](HttpApplication-class)
   * [Builder](HttpApplication-class#builder)
-* [Project structure](Project-structure)
+* [Files structure](Files-structure)
 * [Views](Views)
 * [Models](Models)
 * [HTML parsing](HTML-parsing-with-ModelFile)
