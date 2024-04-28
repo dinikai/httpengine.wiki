@@ -20,7 +20,7 @@ Result:
 
 ## Sections
 ModelFile has `GetSection (string, Dictionary<string, object>)` method to parse sections.
-Sections is code blocks that enclosed in `!==` and `==!`. These blocks have name and we can get it and parse it.
+Sections is code blocks that enclosed in `!==` and `==!`. These blocks have name and we can get and parse it.
 
 Sections example:
 ```html
