@@ -4,3 +4,5 @@
 * [Models](Models)
 * [Views](Views)
 * [HTML parsing](HTML-parsing)
+  * [Tags](HTML-parsing#Tags)
+  * [Sections](HTML-parsing#sections)
