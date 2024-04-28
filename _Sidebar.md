@@ -1,1 +1,1 @@
-### [Getting started](Home)
+- [Getting started](Home)
