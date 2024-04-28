@@ -1,1 +1,20 @@
-123
+Each view represents single HTML file that can be changed with template.
+
+Let's make a view:
+```c#
+public class IndexView : View
+{
+    public string StringParameter { get; set; }
+
+    public ModelFile GetView(ModelRequest request)
+    {
+        var file = File("file.html", request);
+        return file;
+    }
+}
+```
+
+To add the view to view list we need to call `HttpApplication.View<T>();` method:
+```c#
+app.View<IndexView>();
+```
