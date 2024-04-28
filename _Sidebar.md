@@ -2,7 +2,6 @@
   * [Project creation](Home#project-creation)
 * [HttpApplication](HttpApplication-class)
   * [Builder](HttpApplication-class#builder)
-    * [Options](HttpApplication-class#builder-options)
 * [Models](Models)
 * [Views](Views)
 * [HTML parsing](HTML-parsing)
