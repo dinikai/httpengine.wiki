@@ -1,5 +1,4 @@
 * [Get started](Home)
-  * [Project creation](Home#project-creation)
 * [HttpApplication](HttpApplication-class)
   * [Builder](HttpApplication-class#builder)
 * [Models](Models)
