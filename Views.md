@@ -13,6 +13,7 @@ public class IndexView : View
     }
 }
 ```
+This view reads *file.html* file and returns it when called. Also it accepts *StringParameter* parameter.
 
 To add the view to view list we need to call `HttpApplication.View<T>();` method:
 ```c#
