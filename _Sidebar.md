@@ -1,5 +1,5 @@
-* [Get started](wiki)
-  * [Project creation](wiki#project-creation)
+* [Get started](Home)
+  * [Project creation](Home#project-creation)
 * [HttpApplication](HttpApplication-class)
   * [Builder](HttpApplication-class#builder)
     * [Options](HttpApplication-class#builder-options)
