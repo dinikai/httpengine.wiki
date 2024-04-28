@@ -1,4 +1,4 @@
-All models and maps in **httpengine** have a special queue by which they are called. Maps are called first, models called last. Queue is order of adding models.
+All models and maps in **httpengine** have a special queue by which they are called. Maps are called first, models called after maps. Maps and models are called in order of registering in application.
 ```c#
 app.Map("/test", request => new("1")); // First in queue
 app.MapGet("/test2", request => new("2")); // Second in queue
