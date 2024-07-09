@@ -11,5 +11,6 @@
 * [Layouts](Layouts)
 * [Maps](Maps)
 * [Middlewares](Middlewares)
+  * [Common middlewares](Middlewares#common-middlewares)
 * [Routing queue](Routing-queue)
   * [Route skipping](Routing-queue#route-skipping)
