@@ -10,5 +10,6 @@
   * [Sections](HTML-parsing-with-ModelFile#sections)
 * [Layouts](Layouts)
 * [Maps](Maps)
+* [Middlewares](Middlewares)
 * [Routing queue](Routing-queue)
   * [Route skipping](Routing-queue#route-skipping)
