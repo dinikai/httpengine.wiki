@@ -6,7 +6,7 @@ Middleware is intermediary between model and response, each middleware in a chai
 ```c#
 class MyMiddleware : Middleware
 {
-    public override ModelResult(ModelRequest request, ModelResult previous)
+    public override ModelResult OnRequest(ModelRequest request, ModelResult previous)
     {
         if (new Random().Next(100) > 50)
             return previous;
